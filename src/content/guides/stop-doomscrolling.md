@@ -32,7 +32,6 @@ Your to-dos for the day are "veggies". The apps you scroll are "dessert": you pi
 ![The lock screen on a dessert app: locked until you finish a veggie, with today's veggies listed.](/img/02-locked.jpg)
 
 It's hard to talk your way around late at night. Changes to what a veggie earns or how long a session lasts start at midnight, not right away. And it isn't a ban: there are a few passes for the days you need one.
-
 ## What the iPhone can do by itself
 
 Two built-in settings are worth knowing about.
