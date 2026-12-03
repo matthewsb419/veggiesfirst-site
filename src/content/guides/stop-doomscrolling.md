@@ -19,7 +19,6 @@ That's what Veggies First does. It's an iPhone to-do list joined to your screen 
 ## Why trying harder doesn't work
 
 A feed has no end. Nothing in it says "this is a good place to stop", so you're left to stop yourself, usually late at night with the phone already in your hand. A rule you made earlier in the day works better than willpower you have to find in the moment.
-
 ## How Veggies First does it
 
 Your to-dos for the day are "veggies". The apps you scroll are "dessert": you pick single apps, whole categories or websites.

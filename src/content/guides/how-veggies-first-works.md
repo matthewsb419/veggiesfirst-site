@@ -35,8 +35,7 @@ A bar at the top of the app says where you stand all day: open, on a dessert bre
 Life doesn't run to plan, so there's room to move:
 
 - **Passes** open dessert without finishing a veggie, for the days you need one.
-- **Weekend mode** is a day off with nothing to do, picked the day before.
-- **A big day**, where you finish far more than usual, can end with dessert open even if one thing didn't happen.
+- **Weekend mode** is a day off with nothing to do, picked the day before.- **A big day**, where you finish far more than usual, can end with dessert open even if one thing didn't happen.
 
 And it's built so you can't undo it all in a weak moment. Changes to what a veggie earns or how long a session lasts start at midnight. An app you take off the dessert list stays locked until your plate is clean or midnight. A pass takes a deliberate hold, and you can't use two in a row.
 
